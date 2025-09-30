@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #04f0b5;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgb(140, 243, 205);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #02523e;
+    margin-bottom: 10px;
+}
+
+.box {
+    background: #4bf0ca;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #05dcb1;
+}
+
+h2 {
+    color: #01543a;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #1c4839;
+}
+
+input[type="text"],
+select,
+textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #bdc7c3;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.pilihan {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.pilihan label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+button {
+    background: #00ba88;
+    color: rgb(1, 56, 39);
+    padding: 12px 15px;
+    width :80px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #07d776;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #06ea9e;
+}
+
+th, td {
+    border: 2px solid #02341f;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #04d7a2;
+    color: #012e23;
+}
+
+
+.hasil-cari {
+    background: #03e8b2;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 4px;
+    border-left: 4px solid #05dcb1;
+}
+
+.hasil {
+    background: #4bf0ca;
+    border-left-color: #05dcb1;
+}
